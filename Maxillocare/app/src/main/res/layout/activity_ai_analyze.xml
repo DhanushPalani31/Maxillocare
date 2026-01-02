@@ -1,0 +1,59 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Image preview -->
+    <ImageView
+        android:id="@+id/iv_preview_ai"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="centerCrop"
+        android:background="#DDDDDD" />
+
+    <!-- LOADER CONTAINER -->
+    <LinearLayout
+        android:id="@+id/loader_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_preview_ai"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ProgressBar
+            android:id="@+id/progress_ai"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:indeterminateTint="@color/colorPrimary"
+            android:indeterminate="true" />
+
+        <TextView
+            android:id="@+id/tv_loading_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading, please wait..."
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+    <!-- AI RESULT BOX -->
+    <ScrollView
+        android:id="@+id/result_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/loader_container"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_ai_results"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#000"
+            android:textIsSelectable="true"/>
+    </ScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btn_approve" type="id" />
+    <item name="btn_cancel" type="id" />
+    <item name="iv_preview" type="id" />
+    <item name="btn_select_image" type="id" />
+    <item name="btn_upload" type="id" />
+    <item name="ll_analysis_result" type="id" />
+    <item name="tv_analysis_result" type="id" />
+    <item name="tv_remarks" type="id" />
+    <item name="btn_refresh" type="id" />
+    <item name="cv_profile" type="id" />
+    <item name="action_refresh" type="id" />
+    <item name="tv_recipient" type="id" />
+    <item name="ll_empty_state" type="id" />
+    <item name="card_header" type="id" />
+    <item name="tv_description" type="id" />
+    <item name="fab_add" type="id" />
+    <item name="empty_state_view" type="id" />
+    <item name="tv_empty_message" type="id" />
+    <item name="rv_appointments" type="id" />
+    <item name="fab_new_appointment" type="id" />
+
+</resources>

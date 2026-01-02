@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Maxillocare</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="logout">Logout</string>
+    <string name="profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="welcome">Welcome</string>
+    <string name="healing_progress">Healing Progress</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="upload_image">Upload Healing Image</string>
+    <string name="my_appointments">My Appointments</string>
+    <string name="questionnaires">Questionnaires</string>
+    <string name="messages">Messages</string>
+
+    <!-- Appointments -->
+    <string name="appointments">Appointments</string>
+    <string name="new_appointment">New Appointment</string>
+    <string name="appointment_date">Appointment Date</string>
+    <string name="status">Status</string>
+    <string name="approve">Approve</string>
+    <string name="cancel">Cancel</string>
+    <string name="pending">Pending</string>
+    <string name="approved">Approved</string>
+    <string name="cancelled">Cancelled</string>
+
+    <!-- Image Upload -->
+    <string name="select_image">Select Image</string>
+    <string name="upload_analyze">Upload &amp; Analyze</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="analyzing">Analyzing...</string>
+    <string name="analysis_complete">Analysis Complete!</string>
+
+    <!-- Messages -->
+    <string name="type_message">Type a message...</string>
+    <string name="send">Send</string>
+
+    <!-- Patient -->
+    <string name="patient_info">Patient Information</string>
+    <string name="case_type">Case Type</string>
+    <string name="surgery_date">Surgery Date</string>
+    <string name="medical_history">Medical History</string>
+    <string name="healing_images">Healing Images</string>
+
+    <!-- Doctor -->
+    <string name="total_patients">Total Patients</string>
+    <string name="today_appointments">Today\'s Appointments</string>
+    <string name="recent_patients">Recent Patients</string>
+    <string name="view_all_patients">View All Patients</string>
+    <string name="manage_appointments">Manage Appointments</string>
+    <string name="manage_questionnaires">Manage Questionnaires</string>
+
+    <!-- Errors -->
+    <string name="error_occurred">An error occurred</string>
+    <string name="no_data">No data available</string>
+    <string name="loading">Loading...</string>
+    <string name="invalid_credentials">Invalid email or password</string>
+    <string name="field_required">This field is required</string>
+
+    <!-- Success Messages -->
+    <string name="login_success">Login successful!</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="upload_success">Upload successful!</string>
+    <string name="appointment_created">Appointment created successfully</string>
+    <string name="appointment_updated">Appointment updated</string>
+    <string name="message_sent">Message sent</string>
+    <string name="date">Date</string>
+    <string name="Status">Status</string>
+    <string name="notes">Notes</string>
+    <string name="Notes">Notes</string>
+    <string name="date_time"><![CDATA[Date & Time]]></string>
+    <string name="appointment_details">Appointment Details</string>
+    <string name="create_appointment">Create Appointment</string>
+    <string name="select_date_time"><![CDATA[Select Date & Time]]></string>
+    <string name="notes_optional">Notes (optional)</string>
+    <string name="Create_appointment">Create Appointment</string>
+    <string name="upload_healing_image">Upload Healing Image</string>
+    <string name="image_preview">Image Preview</string>
+    <string name="Select_image">Select Image</string>
+    <string name="Upload_analyze"><![CDATA[Upload & Analyze]]></string>
+    <string name="Analysis_complete">Analysis Complete!</string>
+    <string name="healing_0">Healing: 0%</string>
+    <string name="ai_remarks">AI Remarks</string>
+
+</resources>
